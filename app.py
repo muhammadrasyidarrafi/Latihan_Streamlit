@@ -25,7 +25,7 @@ def load_data():
 data = load_data()
 
 # Membuat filter dashboard
-col1, col2 = st.colums(2)
+col1, col2 = st.columns(2)
 pilih_cabang = col1.selectbox("Pilih Cabang",["Semua"] + sorted(data["Nama_Cabang"].unique().tolist()))
 pilih_kategori = col2.selectbox("Pilih Kategori",["Semua"] + sorted(data["Kategori"].unique().tolist()))
 df = data.copy()
